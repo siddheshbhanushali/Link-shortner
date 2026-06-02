@@ -1,0 +1,18 @@
+meta {
+  name: Update Profile
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/auth/profile
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "John Updated",
+    "avatar": "https://example.com/avatar.png"
+  }
+}

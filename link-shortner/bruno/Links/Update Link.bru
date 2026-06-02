@@ -1,0 +1,23 @@
+meta {
+  name: Update Link
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/links/:id
+  body: json
+  auth: none
+}
+
+params:path {
+  id: 
+}
+
+body:json {
+  {
+    "title": "Google Search Updated",
+    "description": "Updated description",
+    "tags": ["search", "web", "updated"]
+  }
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Create Link
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/links
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "originalUrl": "https://www.google.com",
+    "title": "Google Search",
+    "description": "Standard search engine link",
+    "tags": ["search", "google"]
+  //   "customAlias": "googlesearch"
+  }
+}
